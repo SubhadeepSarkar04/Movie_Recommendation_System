@@ -31,7 +31,7 @@ The project features a clean web interface built with Flask and can be deployed 
 * HTML5
 * CSS3
 * Gunicorn
-* Render
+* Vercel
 
 ---
 
